@@ -1,0 +1,15 @@
+menu "Banda Clasificadora Web UI (SoftAP)"
+
+    config BANDA_AP_SSID
+        string "SoftAP Wi-Fi SSID"
+        default "Banda-Clasificadora-C6"
+        help
+            Nombre de la red Wi-Fi creada por el ESP32-C6.
+
+    config BANDA_AP_PASS
+        string "SoftAP Wi-Fi Password"
+        default "12345678"
+        help
+            Contrasena de la red Wi-Fi (minimo 8 caracteres para WPA2).
+
+endmenu
